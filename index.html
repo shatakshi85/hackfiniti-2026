@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HACKFINITI 2026 | 24-Hour National Hackathon</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <div class="logo">HACKFINITI 2026</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="themes.html">Themes</a></li>
+        <li><a href="details.html">Event Details</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <section class="hero">
+      <div class="floating-blob blob-1"></div>
+      <div class="floating-blob blob-2"></div>
+      <div class="floating-blob blob-3"></div>
+      
+      <div class="hero-content">
+        <h1 class="hero-title">HACKFINITI 2026</h1>
+        <h2 class="hero-subtitle">24-Hour National Level Hackathon</h2>
+        <p class="hero-tagline">Code. Create. Conquer Infinity.</p>
+        <p class="hero-description">
+          Join us for an unforgettable 24-hour journey where innovators, creators, and problem-solvers come together to build the future. 
+          Push your limits, collaborate with brilliant minds, and transform ideas into reality at India's most exciting hackathon.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary">Register on Unstop</a>
+          <a href="themes.html" class="btn btn-secondary">Explore Themes</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quick-glance reveal">
+      <h2 class="section-title">Quick Glance</h2>
+      <div class="glance-grid">
+        <div class="glass-card glance-card">
+          <i class="ri-calendar-event-line card-icon"></i>
+          <h3>Dates</h3>
+          <p><strong>Round 1:</strong> Feb 4, 2026 (Online)</p>
+          <p><strong>Finals:</strong> Feb 26-27, 2026</p>
+        </div>
+        
+        <div class="glass-card glance-card">
+          <i class="ri-map-pin-line card-icon"></i>
+          <h3>Location</h3>
+          <p>B V Raju Institute of Technology</p>
+          <p>Narsapur, Telangana</p>
+        </div>
+        
+        <div class="glass-card glance-card">
+          <i class="ri-git-merge-line card-icon"></i>
+          <h3>Mode</h3>
+          <p>Hybrid Event</p>
+          <p>Online + Offline</p>
+        </div>
+        
+        <div class="glass-card glance-card">
+          <i class="ri-trophy-line card-icon"></i>
+          <h3>Prize Pool</h3>
+          <p class="prize-amount">₹50,000</p>
+          <p>+ Certificates & Goodies</p>
+        </div>
+        
+        <div class="glass-card glance-card">
+          <i class="ri-team-line card-icon"></i>
+          <h3>Team Size</h3>
+          <p>3-4 Members</p>
+          <p>Per Team</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section reveal">
+      <div class="cta-content">
+        <h2 class="cta-text">Ready to hack into infinity?</h2>
+        <a href="about.html" class="btn btn-primary">Know More</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-box-line"></i></a>
+        <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+      </div>
+      <p class="footer-text">© 2026 HACKFINITI | B V Raju Institute of Technology</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
+
+<style>
+.hero {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 900px;
+  z-index: 10;
+  position: relative;
+}
+
+.hero-title {
+  font-size: 5rem;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--neon-purple), var(--neon-cyan), var(--neon-magenta));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+  animation: titlePulse 3s ease-in-out infinite;
+  text-shadow: 0 0 50px rgba(191, 0, 255, 0.5);
+}
+
+@keyframes titlePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+.hero-subtitle {
+  font-size: 1.8rem;
+  color: var(--neon-cyan);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+}
+
+.hero-tagline {
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--neon-magenta);
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.glance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.glance-card {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+
+.card-icon {
+  font-size: 3rem;
+  background: linear-gradient(135deg, var(--neon-purple), var(--neon-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.glance-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--neon-cyan);
+}
+
+.glance-card p {
+  color: var(--text-secondary);
+  margin: 0.5rem 0;
+}
+
+.prize-amount {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--neon-purple), var(--neon-magenta));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cta-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(191, 0, 255, 0.1), rgba(0, 240, 255, 0.1));
+  margin: 4rem 0;
+}
+
+.cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cta-text {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  background: linear-gradient(135deg, var(--neon-cyan), var(--neon-magenta));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.3rem;
+  }
+  
+  .hero-tagline {
+    font-size: 1.2rem;
+  }
+  
+  .hero-description {
+    font-size: 1rem;
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+  }
+  
+  .glance-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .cta-text {
+    font-size: 1.8rem;
+  }
+}
+</style>
